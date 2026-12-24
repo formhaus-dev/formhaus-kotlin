@@ -19,6 +19,8 @@ updates:
       gradle:
         patterns: ["*"]
     ignore:
-      - dependency-name: "org.jetbrains.kotlin*"
+      - dependency-name: "org.jetbrains.kotlin:*"
+        update-types: [version-update:semver-major, version-update:semver-minor]
+      - dependency-name: "org.jetbrains.kotlin.*"
         update-types: [version-update:semver-major, version-update:semver-minor]
       - dependency-name: "androidx.compose:compose-bom"
