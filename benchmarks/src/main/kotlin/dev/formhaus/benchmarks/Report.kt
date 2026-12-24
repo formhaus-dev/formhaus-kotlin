@@ -90,7 +90,7 @@ fun main(args: Array<String>) {
     println(
         "\njava.util.regex runs pathological patterns outside JMH: the median of ${sampling.runs} calls " +
             "after ${sampling.warmups} warmups, each call capped at ${sampling.capSeconds} s. " +
-            "It reads `[^]` as `[\\s\\S]` and `[]` as `[^\\s\\S]`.",
+            """It reads `[^]` as `[\s\S]` and `[]` as `[^\s\S]`.""",
     )
     println("\nRecall: median\n")
     println(singleTable(jmh, recallRows))
