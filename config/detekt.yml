@@ -50,6 +50,8 @@ style:
     active: false
   ReturnCount:
     active: false
+  StringShouldBeRawString:
+    active: false
 
 exceptions:
   TooGenericExceptionCaught:
